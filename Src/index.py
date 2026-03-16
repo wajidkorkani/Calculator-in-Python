@@ -9,9 +9,11 @@ entry.pack(pady=20, padx=60)
 button_frame = ctk.CTkFrame(root, fg_color="gray")
 button_frame.pack(pady=20, padx=60, fill="both", expand=True)
 
-for i in range(3):
-    button = ctk.CTkButton(button_frame, text=str(i), width=150, height=150, font=("Arial", 20), fg_color="black", text_color="white")
-    # button.grid(row=i//2, column=i%4, padx=5, pady=5)
-    button.pack(side="top", padx=5, pady=5)
+button = ctk.CTkButton(button_frame, text=str(1), width=150, height=150, font=("Arial", 20), fg_color="black", text_color="white")
+button.pack(side="top", padx=5, pady=5)
+button = ctk.CTkButton(button_frame, text=str(2), width=150, height=150, font=("Arial", 20), fg_color="black", text_color="white")
+button.pack(side="top", padx=5, pady=5)
+button = ctk.CTkButton(button_frame, text=str(3), width=150, height=150, font=("Arial", 20), fg_color="black", text_color="white")
+button.pack(side="top", padx=5, pady=5)
 
 root.mainloop()
